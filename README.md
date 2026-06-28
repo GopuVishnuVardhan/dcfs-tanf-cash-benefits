@@ -1,0 +1,1 @@
+# TanfCashBenefits\n\nCalculates TANF Cash Benefits.\n\n## Details\nPlugin for Illinois DCFS. Registered on dcfs_iestransaction.

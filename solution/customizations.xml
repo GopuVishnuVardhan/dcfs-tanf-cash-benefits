@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Entities></Entities>
+  <Roles></Roles>
+  <Workflows></Workflows>
+  <FieldSecurityProfiles></FieldSecurityProfiles>
+  <Templates></Templates>
+  <EntityMaps></EntityMaps>
+  <EntityRelationships></EntityRelationships>
+  <OrganizationSettings></OrganizationSettings>
+  <optionsets></optionsets>
+  <CustomControls></CustomControls>
+  <EntityDataProviders></EntityDataProviders>
+  <PluginAssemblies>
+    <PluginAssembly>
+      <SourceType>0</SourceType>
+      <IsolationMode>2</IsolationMode>
+      <Name>DCFS.TanfCashBenefits</Name>
+      <Content>{{ASSEMBLY_CONTENT_BASE64}}</Content>
+      <PluginTypes>
+        <PluginType>
+          <TypeName>DCFS.TanfCashBenefits.TanfCashBenefitsPlugin</TypeName>
+          <Name>DCFS.TanfCashBenefits.TanfCashBenefitsPlugin</Name>
+          <Steps>
+            <Step>
+              <Name>Create of dcfs_iestransaction</Name>
+              <Mode>0</Mode>
+              <Stage>40</Stage>
+              <PrimaryEntityName>dcfs_iestransaction</PrimaryEntityName>
+              <MessageName>Create</MessageName>
+              <FilteringAttributes>dcfs_transactiontype</FilteringAttributes>
+            </Step>
+          </Steps>
+        </PluginType>
+      </PluginTypes>
+    </PluginAssembly>
+  </PluginAssemblies>
+</ImportExportXml>
